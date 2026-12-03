@@ -19,12 +19,12 @@ export default function Hamburger(props) {
         <li className={headerstyles.link}>
           <Link to="/projects" onClick={props.onClick} >Projects</Link>
         </li>
-        <li className={headerstyles.link}>
+        {/*<li className={headerstyles.link}>
           <Link to="/contact" onClick={props.onClick} >Contact</Link>
-        </li>
-        <li className={headerstyles.link}>
+        </li>*/}
+        {/*<li className={headerstyles.link}>
           <Link to="/gap" onClick={props.onClick}>Resume Gap</Link>
-        </li>
+        </li>*/}
       </ul>
     </nav>
   )

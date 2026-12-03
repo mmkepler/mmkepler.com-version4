@@ -8,7 +8,7 @@ import About from './components/About'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
 import Resume from './components/Resume'
-import Gap from './components/Gap'
+//import Gap from './components/Gap'
 import Footer from './components/Footer'
 import './styles/App.css'
 import NotFound from './components/NotFound'
@@ -36,9 +36,10 @@ function App() {
           <Route path="/about" element={<About/>}/>
           <Route path="/skills" element={<Skills/>}/>
           <Route path="/projects" element={<Projects/>}/>
-          <Route path="/contact" element={<Contact/>}/>
+          {/* Removing due to constant spam emails and weird bot activity
+          <Route path="/contact" element={<Contact/>}/>*/}
           <Route path="/resume" element={<Resume/>}/>
-          <Route path="/gap" element={<Gap/>}/>
+          {/*<Route path="/gap" element={<Gap/>}/>*/}
           <Route path="*" element={<NotFound/>}/>
         </Routes>
       </div>

@@ -12,7 +12,7 @@ export default function Contact() {
   const [failure, setFailure] = useState(false)
   const [showForm, setShowForm] = useState(true)
 
-console.log("formData ", formData)
+  console.log("formData ", formData)
   const handleChange = (e) => {
     const {name, value} = e.target
     setFormData({...formData, [name]: value})

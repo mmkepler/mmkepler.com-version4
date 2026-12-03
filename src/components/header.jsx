@@ -18,11 +18,11 @@ export default function Header(props) {
         <li className={`${headerstyles.items} ${headerstyles.single}`}>
           <Link to="/projects">Projects</Link>
         </li>
-        <li className={`${headerstyles.items} ${headerstyles.single}`}>
+        {/*<li className={`${headerstyles.items} ${headerstyles.single}`}>
           <Link to="/contact">Contact</Link>
-        </li>
-        <li className={headerstyles.items} id={headerstyles.gapLink}>
-          <Link to="/gap">Resume<br></br>Gap</Link>
+        </li>*/}
+        <li className={`${headerstyles.items} ${headerstyles.single}`}>
+          <Link to="/resume">Resume</Link>
         </li>
         <li className={headerstyles.toggle}>
           <button className={headerstyles.menu} onClick={props.onClick}>

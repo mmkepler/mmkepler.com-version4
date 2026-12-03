@@ -11,7 +11,7 @@ export default function Gap() {
       </div>
       <section className={gapstyles.section}>
         <div className={gapstyles.storywrap}>
-
+          
         </div>
         
       </section>
